@@ -42,38 +42,42 @@
 
 
     <!-- Topbar Start -->
-    <div class="container-fluid bg-dark text-white wow fadeIn" data-wow-delay="0.1s">
-        <div class="container py-2">
-            <nav class="navbar navbar-expand-lg navbar-dark p-0">
-                <!-- LOGO (SD siempre visible + Nombre oculto en móvil) -->
-                <a href="index.html" class="navbar-brand d-flex align-items-center text-decoration-none m-0">
-                    <span class="text-danger fw-bold fs-2 fs-lg-1" style="line-height: 1; letter-spacing: 2px;">SD</span>
-                        <!-- Volvemos a poner d-none d-md-block para ocultarlo solo en móviles -->
-                        <div class="ms-3 d-none d-md-block"> 
-                            <span class="text-white fw-bold d-block fs-5 fs-lg-2 mb-0" style="line-height: 1;">Serralleria Dori, S.L.</span>
-                        </div>
-                </a>
-                <!-- BOTÓN HAMBURGUESA -->
-                <button class="navbar-toggler border-0 shadow-none rounded-pill" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <!-- MENÚ DESPLEGABLE -->
-                <div class="collapse navbar-collapse" id="navbarCollapse">
-                    <div class="navbar-nav ms-auto align-items-center gap-2 pt-3 pt-lg-0">
-                        <a href="index.html" class="nav-link text-white active px-2">Inicio</a>
-                        <a href="service.html" class="nav-link text-white px-2">Servicios</a>
-                        <a href="contact.html" class="nav-link text-white px-2">Contacto</a>
-                        
-                        <!-- Botón Llamar (Ocupa todo el ancho en móvil para facilitar el toque) -->
-                        <a href="tel:+34639506938" class="btn btn-danger py-2 px-4 mt-2 mt-lg-0 w-100 w-lg-auto text-center d-lg-none">
-                            <i class="fa fa-phone-alt me-2"></i> Llamar
-                        </a>
-                    </div>
+<div class="container-fluid bg-dark text-white wow fadeIn" data-wow-delay="0.1s">
+    <!-- CAMBIO 1: Quitamos py-2. Ahora el padding lo controla el navbar -->
+    <div class="container py-1"> 
+        <nav class="navbar navbar-expand-lg navbar-dark p-0">
+            <!-- LOGO -->
+            <a href="index.html" class="navbar-brand d-flex align-items-center text-decoration-none m-0 py-2">
+                <!-- CAMBIO 2: Aumentamos el tamaño. En escritorio (lg) ahora es fs-1 -->
+                <span class="text-danger fw-bold fs-3 fs-lg-1" style="line-height: 1; letter-spacing: 2px;">SD</span>
+                
+                <div class="ms-3 d-none d-md-block"> 
+                    <!-- CAMBIO 3: El texto acompaña al logo con fs-lg-2 -->
+                    <span class="text-white fw-bold d-block fs-5 fs-lg-2 mb-0" style="line-height: 1;">Serralleria Dori, S.L.</span>
                 </div>
-            </nav>
-        </div>
+            </a>
+
+            <!-- BOTÓN HAMBURGUESA -->
+            <button class="navbar-toggler border-0 shadow-none rounded-pill" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- MENÚ DESPLEGABLE -->
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto align-items-center gap-2 pt-3 pt-lg-0">
+                    <a href="index.html" class="nav-link text-white active px-2">Inicio</a>
+                    <a href="service.html" class="nav-link text-white px-2">Servicios</a>
+                    <a href="contact.html" class="nav-link text-white px-2">Contacto</a>
+                    
+                    <a href="tel:+34639506938" class="btn btn-danger py-2 px-4 mt-2 mt-lg-0 w-100 w-lg-auto text-center d-lg-none">
+                        <i class="fa fa-phone-alt me-2"></i> Llamar
+                    </a>
+                </div>
+            </div>
+        </nav>
     </div>
-    <!-- Topbar End -->
+</div>
+<!-- Topbar End -->
 
     <!-- Carousel Start -->
     <div class="container-fluid p-0 mb-6 wow fadeIn" data-wow-delay="0.1s">
